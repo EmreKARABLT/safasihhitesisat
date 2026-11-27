@@ -117,16 +117,16 @@ Konum içermeyen hizmet ifadelerini, gerçek hizmet bölgesi bilgileriyle birlik
 
 ### Seçilen tasarım yönü
 
-Güven veren, modern, temiz ve kullanışlı bir görünüm. Arama çağrısının önüne geçmeyen, ölçülü ve sade bir yerleşimde lacivert, teal ve beyaz kullanın.
+Güven veren, modern, temiz ve kullanışlı bir görünüm. Arama çağrısının önüne geçmeyen, ölçülü ve sade bir yerleşimde koyu gri, kırmızı ve beyaz kullanın.
 
 ### Başlangıç renk değerleri
 
 Bunlar önerilen başlangıç değerleridir; uygulama sırasında kontrastı kontrol edin ve gerekirse ayarlayın:
 
-- Koyu lacivert: `#123047` — başlıklar, gezinme ve alt bilgi
-- Teal: `#0F766E` — birincil CTA ve etkileşim vurguları
+- Koyu gri: `#1F1F1F` — başlıklar, gezinme ve alt bilgi
+- Kırmızı: `#B42318` — birincil CTA ve etkileşim vurguları
 - Beyaz: `#FFFFFF` — ana yüzeyler ve koyu arka plan üstündeki metin
-- Açık teal: `#E8F5F3` — ikincil yüzeyler ve hafif vurgular
+- Açık kırmızı: `#FEE4E2` — ikincil yüzeyler ve hafif vurgular
 - Koyu metin: `#1B2730` — açık arka plan üstündeki gövde metni
 - İkincil gri: `#5D6A72` — yardımcı metinler ve ayırıcılar
 

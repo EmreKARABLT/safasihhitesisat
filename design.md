@@ -25,7 +25,7 @@ Bu not, görsel dili ve etkileşim kalıplarını özetler; metin, marka, görse
 
 ## Bağcılar sitesi için tasarım kararı
 
-- Referanstaki canlı mavi yerine `plan.md` içindeki lacivert `#123047`, teal `#0F766E`, beyaz ve açık teal `#E8F5F3` paleti korunsun.
+- Referanstaki canlı mavi yerine koyu gri `#1F1F1F`, kırmızı `#B42318`, beyaz ve açık kırmızı `#FEE4E2` paleti kullanılsın.
 - 30–60 yaş kitlesi için büyük ve belirgin başlıklar, rahat satır aralığı, yüksek kontrast, geniş dokunma alanları ve doğrudan Türkçe kullanılsın. Menü kısa, telefon/iletişim çağrısı kolay bulunur olsun.
 - Referanstaki geniş içerik ağacı yerine planlanan üç sayfa kullanılsın: Ana Sayfa, Hizmetler ve İletişim.
 - Ana sayfada büyük yerel başlık, tek bir güçlü iletişim çağrısı, hizmet özeti, onaylı bölgeler ve kısa iletişim adımları önceliklendirilsin.
@@ -35,7 +35,7 @@ Bu not, görsel dili ve etkileşim kalıplarını özetler; metin, marka, görse
 
 ## Bu projede uygulanmış ve sonraki adım olabilecekler
 
-- Mevcut HTML/CSS taslağı, lacivert-teal palet, büyük hero başlığı, belirgin iletişim bağlantısı, hizmet kartları ve onaylı bölge listesiyle bu yönelimin bir kısmını uygular.
+- Mevcut HTML/CSS taslağı koyu gri-kırmızı paleti; büyük hero başlığı, belirgin iletişim bağlantısı, hizmet kartları ve onaylı bölge listesiyle uygular.
 - Taslak hizmet başlıkları ile telefon/çalışma saati bilgileri özellikle doğrulanmayı bekleyen içerik olarak işaretlidir.
 - Görsel kaliteyi referansa yaklaştıracak en değerli sonraki girdi, işletmeden sağlanmış özgün bir iş fotoğrafı ve gerçek iletişim bilgileridir.
 
@@ -60,7 +60,7 @@ Doğrudan incelenen sayfalar:
 
 ### Farklılaştırma ve doğrulama sınırları
 
-- Reyhan Tesisat'ın koyu fotoğraf üstü tasarımı ve canlı mavi vurguları görsel referans olarak kalmalı; Bağcılar projesi kendi lacivert-teal paletini, logosunu, metnini ve bileşen düzenini korumalı.
+- Reyhan Tesisat'ın koyu fotoğraf üstü tasarımı ve canlı mavi vurguları görsel referans olarak kalmalı; Bağcılar projesi kendi koyu gri-kırmızı paletini, logosunu, metnini ve bileşen düzenini korumalı.
 - Karşılaştırılan sitedeki telefon, WhatsApp, çalışma saatleri, hizmet yöntemleri, deneyim, garanti ve sonuç ifadeleri Reyhan Tesisat'a aittir; Bağcılar işletmesi için kanıt veya içerik olarak kullanılamaz.
 - Bağcılar planındaki üç sayfalı kapsam korunmalı. Çok sayıda ilçe/hizmet alt sayfası, sosyal hesap, iletişim kanalı veya sabit düğme eklemek için önce gerçek içerik ve işletme onayı gerekir.
 - 30–60 yaş kitlesi için fotoğraf ve görsel güçlendirme, büyük başlıkları, rahat metin boyutunu, belirgin CTA'yı ve sade menüyü gölgelememeli.
