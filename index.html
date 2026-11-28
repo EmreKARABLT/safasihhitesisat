@@ -21,7 +21,7 @@
         <a href="#hizmetler">Hizmetler</a>
         <a href="#iletisim">İletişim</a>
       </nav>
-      <a class="home-header-phone" href="tel:+905415527952">7/24 Hemen Ara</a>
+      <a class="home-header-phone contact-call" href="tel:+905415527952">7/24 Hemen Ara</a>
       <details class="mobile-menu home-menu">
         <summary aria-label="Menüyü aç veya kapat"><span></span><span></span><span></span></summary>
         <nav aria-label="Mobil gezinme">
@@ -42,8 +42,8 @@
           <p>Kırmadan dökmeden noktasal olarak su kaçağı tespiti</p>
           <a class="home-phone" href="tel:+905415527952">0541 552 79 52</a>
           <div class="home-actions">
-            <a class="home-button" href="tel:+905415527952">Hemen Ara</a>
-            <a class="home-button home-button-whatsapp" href="https://wa.me/905415527952">WhatsApp</a>
+            <a class="home-button contact-call" href="tel:+905415527952">Hemen Ara</a>
+            <a class="home-button home-button-whatsapp contact-whatsapp" href="https://wa.me/905415527952?text=Merhaba%2C%20tesisat%20hizmetiniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp</a>
           </div>
         </div>
         <div class="home-hero-images" aria-label="Temsili tesisat görselleri">
@@ -78,42 +78,57 @@
 
     <section class="home-welcome container" aria-labelledby="welcome-heading">
       <div class="home-welcome-image">
-        <img src="assets/figma-plumbing-work.png" alt="">
-        <span class="home-image-note">Görsel temsilidir.</span>
+        <img src="assets/additional_photos/figma-plumbing-work.png" alt="" loading="lazy">
       </div>
       <div class="home-welcome-copy">
-        <h2 id="welcome-heading">Tesisat ihtiyaçlarınız için BagTesisat</h2>
-        <p>Su kaçağı tespiti ve onarımı başta olmak üzere tesisat, montaj ve bakım onarım hizmetlerimiz hakkında bilgi alın.</p>
+        <h2 id="welcome-heading">Evinizdeki tesisat sorunları için yanınızdayız.</h2>
+        <p>Su kaçağından banyo bakımına, tesisatla ilgili ihtiyaçlarınızı dinliyoruz. Sorununuzu paylaşın, ihtiyacınıza uygun hizmet hakkında birlikte konuşalım.</p>
         <a class="home-button" href="#hizmetler">Hizmetleri Gör</a>
       </div>
     </section>
 
-    <section class="home-about">
-      <div class="container home-about-inner">
-        <div class="home-about-image">
-          <img src="assets/figma-plumbing-service.png" alt="">
-          <span class="home-image-note">Görsel temsilidir.</span>
-        </div>
-        <div class="home-about-copy">
-          <h2>Bağcılar'da tesisat desteği</h2>
-          <p>Su kaçağı veya tesisat ihtiyacınızı paylaşmak için BagTesisat ile iletişime geçebilirsiniz.</p>
-          <h3>7/24 iletişim</h3>
-          <p>Bulunduğunuz yeri ve yaşadığınız sorunu anlatarak hizmet kapsamı hakkında bilgi alabilirsiniz.</p>
-          <a href="https://wa.me/905415527952">WhatsApp üzerinden yazın <span aria-hidden="true">→</span></a>
+    <section class="home-numbers" aria-label="İşletme bilgileri">
+      <div class="container">
+        <div class="home-numbers-grid">
+          <div><strong>1.000+</strong><span>müşteri</span></div>
+          <div><strong>10 yıl</strong><span>tecrübe</span></div>
+          <div><strong>7/24</strong><span>iletişim</span></div>
         </div>
       </div>
     </section>
 
     <section class="home-services container" id="hizmetler">
-      <h2>Hizmetlerimiz</h2>
-      <p>Su kaçağı tespitinden bakım ve onarım işlerine, ihtiyacınız için bize ulaşın.</p>
-      <ul class="home-services-list">
-        <li id="su-kacagi"><a href="hizmetler.html#su-kacagi">Su kaçağı tespit ve onarımı</a></li>
-        <li id="tesisat-isleri"><a href="hizmetler.html#tesisat-isleri">Tesisat işleri</a></li>
-        <li><a href="hizmetler.html#montaj">Montaj</a></li>
-        <li><a href="hizmetler.html#banyo-bakim">Banyo bakım onarım işleri</a></li>
-        <li><a href="hizmetler.html#kat-kaloriferi">Kat kaloriferi bakım onarım işleri</a></li>
-      </ul>
+      <div class="home-services-heading">
+        <h2>Birçok tesisat ihtiyacı için tek adres.</h2>
+        <p>Su kaçağı tespitinden montaj ve bakım işlerine kadar hizmetlerimizi inceleyin.</p>
+      </div>
+      <div class="home-services-layout">
+        <div class="home-services-image">
+          <img src="assets/additional_photos/timur-shakerzianov-c314Gh8dXAo-unsplash.jpg" alt="" loading="lazy">
+        </div>
+        <ul class="home-services-list">
+          <li id="su-kacagi"><a href="hizmetler.html#su-kacagi"><span><strong>Su kaçağı tespit ve onarımı</strong><small>Su kaçağının noktasal tespiti ve onarımı</small></span><span aria-hidden="true">→</span></a></li>
+          <li id="tesisat-isleri"><a href="hizmetler.html#tesisat-isleri"><span><strong>Tesisat işleri</strong><small>Sıhhi tesisatla ilgili ihtiyaçlarınız</small></span><span aria-hidden="true">→</span></a></li>
+          <li><a href="hizmetler.html#montaj"><span><strong>Montaj</strong><small>Tesisatla ilgili montaj işleri</small></span><span aria-hidden="true">→</span></a></li>
+          <li><a href="hizmetler.html#banyo-bakim"><span><strong>Banyo bakım ve onarımı</strong><small>Banyo tesisatındaki bakım ve onarım işleri</small></span><span aria-hidden="true">→</span></a></li>
+          <li><a href="hizmetler.html#kat-kaloriferi"><span><strong>Kat kaloriferi bakım ve onarımı</strong><small>Kat kaloriferi sistemleri için bakım ve onarım</small></span><span aria-hidden="true">→</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="home-process">
+      <div class="container home-process-inner">
+        <div>
+          <h2>İhtiyacınızı anlatın, birlikte konuşalım.</h2>
+          <p>Bağcılar ve çevresindeki tesisat ihtiyaçlarınız için bize telefonla veya WhatsApp üzerinden ulaşabilirsiniz.</p>
+          <a href="https://wa.me/905415527952?text=Merhaba%2C%20tesisat%20hizmetiniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp üzerinden yazın <span aria-hidden="true">→</span></a>
+        </div>
+        <ol>
+          <li><strong>Bulunduğunuz yeri paylaşın</strong><span>İlçe veya mahallenizi belirtin.</span></li>
+          <li><strong>Sorunu kısaca anlatın</strong><span>Etkilenen alanı ve gözlemlediğiniz durumu paylaşın.</span></li>
+          <li><strong>Hizmet hakkında bilgi alın</strong><span>İhtiyacınız ve hizmet kapsamı hakkında görüşelim.</span></li>
+        </ol>
+      </div>
     </section>
 
     <section class="home-contact" id="iletisim">
@@ -123,8 +138,8 @@
           <p>Bağcılar'da tesisat hizmetleri için 7/24 bize ulaşabilirsiniz.</p>
         </div>
         <div class="home-actions">
-          <a class="home-button home-button-light" href="tel:+905415527952">0541 552 79 52</a>
-          <a class="home-button home-button-whatsapp" href="https://wa.me/905415527952">WhatsApp</a>
+          <a class="home-button home-button-light contact-call" href="tel:+905415527952">0541 552 79 52</a>
+          <a class="home-button home-button-whatsapp contact-whatsapp" href="https://wa.me/905415527952?text=Merhaba%2C%20tesisat%20hizmetiniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp</a>
         </div>
       </div>
     </section>
@@ -137,7 +152,7 @@
         <p>Bağcılar'da su kaçağı tespiti ve tesisat hizmetleri.</p>
       </div>
       <nav aria-label="Alt gezinme"><strong>Sayfalar</strong><a href="index.html">Ana Sayfa</a><a href="#hizmetler">Hizmetler</a><a href="#iletisim">İletişim</a></nav>
-      <div class="home-footer-contact"><strong>İletişim</strong><a href="tel:+905415527952">0541 552 79 52</a><a href="https://wa.me/905415527952">WhatsApp</a></div>
+      <div class="home-footer-contact"><strong>İletişim</strong><a href="tel:+905415527952">0541 552 79 52</a><a href="https://wa.me/905415527952?text=Merhaba%2C%20tesisat%20hizmetiniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp</a></div>
     </div>
     <div class="container home-footer-bottom">© 2026 BagTesisat</div>
   </footer>

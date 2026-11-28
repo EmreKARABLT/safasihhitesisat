@@ -1,14 +1,37 @@
-# Bağcılar Tesisat
+# BagTesisat
 
-Static, responsive Turkish plumbing-services website. Open `index.html` directly in a browser, or serve this folder with any static web server.
+Bağcılar ve çevresinde sunulan tesisat hizmetleri için hazırlanmış, Türkçe ve mobil uyumlu bir web sitesi.
 
-## Pages
+## Hizmetler
 
-- `index.html` — Home
-- `hizmetler.html` — Services
-- `iletisim.html` — Contact
-- `styles.css` — Shared responsive styles
-- `tasarim-01/tasarim-01.html` / `tasarim-01/tasarim-01.css` — Selected design 01 as a standalone homepage preview
-- `tasarim-laboratuvari/tasarim-laboratuvari.html` — The original 20-design comparison
+- Su kaçağı tespiti ve onarımı
+- Sıhhi tesisat işleri
+- Tesisat montajı
+- Banyo bakım ve onarımı
+- Kat kaloriferi bakım ve onarımı
 
-The homepage uses the confirmed owner number and 7/24 service information. Its Figma template photos are illustrative, and the circled B is a temporary mark rather than an official logo. The services and contact pages still contain provisional content and phone placeholders.
+## İletişim
+
+Telefon: **0541 552 79 52**
+
+Site üzerinden telefonla aranabilir veya WhatsApp'ta hazır mesaj içeren bir sohbet açılabilir. WhatsApp mesajı kullanıcı tarafından gönderilir.
+
+## Proje yapısı
+
+- `index.html` — Ana sayfa
+- `hizmetler.html` — Hizmetler
+- `iletisim.html` — İletişim
+- `styles.css` — Ortak ve mobil uyumlu stiller
+- `assets/` — Site görselleri
+
+## Yerel çalıştırma
+
+`index.html` dosyasını tarayıcıda açın. Site statik HTML ve CSS kullandığı için çalıştırmak üzere paket kurulumu veya derleme gerekmez.
+
+## Yayınlama
+
+Site, statik dosya barındıran bir hizmette yayınlanabilir. HTML dosyalarını, `styles.css` dosyasını ve kullanılan `assets/` görsellerini aynı klasör yapısıyla yükleyin.
+
+## İçerik güncelleme
+
+Metinler ilgili HTML dosyalarından, görünüm ise `styles.css` üzerinden düzenlenebilir. Telefon veya WhatsApp numarası değişirse bağlantılar tüm sayfalarda güncellenmelidir.
