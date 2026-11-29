@@ -22,6 +22,7 @@ Site üzerinden telefonla aranabilir veya WhatsApp'ta hazır mesaj içeren bir s
 - `hizmetler.html` — Hizmetler
 - `iletisim.html` — İletişim
 - `styles.css` — Ortak ve mobil uyumlu stiller
+- `menu.js` — Mobil menü etkileşimi
 - `assets/` — Site görselleri
 
 ## Yerel çalıştırma
