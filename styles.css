@@ -397,6 +397,9 @@ h1, h2, h3 { color: var(--charcoal); line-height: 1.16; letter-spacing: -.035em;
 .home-footer-main a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .home-footer-bottom { padding-block: 18px; border-top: 1px solid rgb(255 255 255 / 15%); color: #bdcdd5; font-size: .8rem; }
 
+@media (min-width: 1441px) {
+  .home-hero-copy { padding-bottom: 40px; }
+}
 @media (max-width: 1079.98px) {
   .home-hero-inner { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0; }
   .home-hero-images { overflow: hidden; }
