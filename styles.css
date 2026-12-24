@@ -202,6 +202,8 @@ h1, h2, h3 { color: var(--charcoal); line-height: 1.16; letter-spacing: -.035em;
 .area-list-light { margin-top: 31px; border-top: 1px solid var(--line); }
 .area-list-light span { color: var(--charcoal); border-bottom-color: var(--line); }
 .area-list-light b { color: var(--red-dark); background: var(--red-soft); }
+.area-list a { min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 4px; }
+.area-list a:hover { color: var(--red); }
 
 @media (max-width: 900px) {
   .container { width: min(var(--container), calc(100% - 40px)); }
@@ -400,6 +402,20 @@ h1, h2, h3 { color: var(--charcoal); line-height: 1.16; letter-spacing: -.035em;
 @media (min-width: 1441px) {
   .home-hero-copy { padding-bottom: 40px; }
 }
+
+.local-symptom-layout { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; margin-top: 20px; max-width: 760px; }
+.page-hero-inner-single { grid-template-columns: 1fr; }
+.local-symptom-heading > div { max-width: 760px; }
+.local-symptom-cta { display: grid; justify-items: start; gap: 14px; margin-top: 28px; }
+.local-symptom-cta p { max-width: 620px; margin: 0; color: var(--ink); font-size: 1rem; font-weight: 700; }
+.local-content-copy { max-width: 760px; margin-bottom: 0; color: var(--muted); font-size: 1.04rem; }
+.local-checklist { display: grid; gap: 12px; margin: 0; padding-left: 22px; color: var(--ink); }
+.local-checklist li { padding-left: 5px; }
+.local-faq-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 30px; }
+.local-faq-card { min-height: 0; }
+.local-faq-card h3 { font-size: 1.17rem; }
+.local-faq-card p { margin-bottom: 0; }
+.local-contact-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 @media (max-width: 1079.98px) {
   .home-hero-inner { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0; }
   .home-hero-images { overflow: hidden; }
@@ -439,6 +455,9 @@ h1, h2, h3 { color: var(--charcoal); line-height: 1.16; letter-spacing: -.035em;
   .home-numbers-grid span { font-size: .85rem; }
   .home-services { padding-block: 55px; }
   .home-services-layout, .home-process-inner { grid-template-columns: 1fr; gap: 28px; }
+  .local-symptom-layout, .local-faq-grid { grid-template-columns: 1fr; gap: 20px; }
+  .local-contact-actions { width: 100%; flex-direction: column; }
+  .local-contact-actions .button { width: 100%; }
   .home-services-image { min-height: 260px; }
   .home-process { padding-block: 55px; }
   .home-footer-main { grid-template-columns: 1fr 1fr; gap: 30px; }

@@ -2,22 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bagtesisat.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://bagtesisat.com/bagcilar-su-kacagi-tespiti.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://bagtesisat.com/bagcilar-su-kacagi-tespiti</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bagtesisat.com/hizmetler.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://bagtesisat.com/gunesli-su-kacagi-tespiti</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bagtesisat.com/iletisim.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>https://bagtesisat.com/gungoren-su-kacagi-tespiti</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagtesisat.com/mahmutbey-su-kacagi-tespiti</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagtesisat.com/kirazli-su-kacagi-tespiti</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagtesisat.com/demirkapi-su-kacagi-tespiti</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagtesisat.com/hizmetler</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bagtesisat.com/iletisim</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

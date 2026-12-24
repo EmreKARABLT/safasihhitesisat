@@ -1,4 +1,4 @@
-# Bağ Tesisat
+# BağTesisat
 
 Bağcılar ve çevresinde sunulan tesisat hizmetleri için hazırlanmış, Türkçe ve mobil uyumlu bir web sitesi.
 
@@ -21,12 +21,14 @@ Site üzerinden telefonla aranabilir veya WhatsApp'ta hazır mesaj içeren bir s
 - `index.html` — Ana sayfa
 - `hizmetler.html` — Hizmetler
 - `iletisim.html` — İletişim
+- `bagcilar-su-kacagi-tespiti.html` — Bağcılar su kaçağı tespiti sayfası
+- `gungoren-`, `mahmutbey-`, `kirazli-`, `demirkapi-`, `gunesli-su-kacagi-tespiti.html` — Bölge sayfaları; yeni sayfa eklerken `sitemap.xml` ve bölge listelerini de güncelleyin
 - `styles.css` — Ortak ve mobil uyumlu stiller
 - `assets/` — Site görselleri
 
 ## Yerel çalıştırma
 
-`index.html` dosyasını tarayıcıda açın. Site statik HTML ve CSS kullandığı için çalıştırmak üzere paket kurulumu veya derleme gerekmez.
+Sayfaları yerelde görüntülemek için uzantısız adresleri karşılık gelen `.html` dosyalarına yönlendirebilen bir statik sunucu kullanın. Dosyaya çift tıklayarak açıldığında uzantısız bağlantılar çalışmaz. Yayında GitHub Pages bu adresleri `.html` dosyalarından sunar; yeni linkleri de uzantısız yazın. Derleme gerekmez.
 
 ## Yayınlama
 
